@@ -1,0 +1,73 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>长田度假农庄 · 丁屋岭驿站 | 沉浸式云游</title>
+<meta name="description" content="走进长田度假农庄·丁屋岭驿站：竹林山谷、木栈长廊、木屋茶厅、夜色庭院。餐饮 · 娱乐 · 民宿。">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "./lib/three.module.js" } }
+</script>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div class="vignette"></div>
+
+<div id="loader">
+  <div class="loader-inner">
+    <div class="seal">丁屋岭</div>
+    <p class="loader-title">长田度假农庄</p>
+    <div class="bar"><i id="bar"></i></div>
+    <p class="loader-tip" id="loaderTip">正在把照片变成可以走进去的空间…</p>
+    <button id="enterBtn" class="btn-enter" hidden>进入山谷</button>
+  </div>
+</div>
+
+<header class="top">
+  <div class="brand">
+    <span class="brand-seal">驿</span>
+    <div><b>长田度假农庄</b><small>丁屋岭驿站 · 餐饮 娱乐 民宿</small></div>
+  </div>
+  <div class="top-actions">
+    <button id="tourBtn" class="chip" title="自动导览">▶ 自动导览</button>
+    <button id="soundBtn" class="chip" title="环境音">♪ 环境音</button>
+    <button id="contactBtn" class="chip chip-cta">预订 / 咨询</button>
+  </div>
+</header>
+
+<section class="caption" id="caption">
+  <p class="cap-index" id="capIndex">01 / 08</p>
+  <h1 id="capTitle">山谷初见</h1>
+  <p class="cap-sub" id="capSub"></p>
+  <p class="cap-desc" id="capDesc"></p>
+  <div class="variants" id="variants"></div>
+</section>
+
+<button class="nav-arrow prev" id="prevBtn" aria-label="上一处">‹</button>
+<button class="nav-arrow next" id="nextBtn" aria-label="下一处">›</button>
+
+<div class="hint" id="hint">拖动环顾 · 滚轮/双指向前走 · 移动鼠标感受纵深</div>
+
+<nav class="strip" id="strip"></nav>
+
+<div class="modal" id="contact" hidden>
+  <div class="modal-card">
+    <button class="close" id="closeContact">×</button>
+    <h2>预订 · 咨询</h2>
+    <p class="muted">长田度假农庄 · 丁屋岭驿站</p>
+    <a class="tel" href="tel:6618825">☎ 6618825</a>
+    <a class="tel" href="tel:18250133257">📱 182 5013 3257</a>
+    <ul class="feat">
+      <li>🏡 木构民宿客房 · 独立茶厅</li>
+      <li>🍲 农家宴 · 院落长桌 · 团建聚餐</li>
+      <li>🍵 夜色茶亭 · 竹林山谷 · 木栈长廊</li>
+    </ul>
+    <p class="muted small">本页三维空间由实拍照片经 AI 深度估计生成，仅供体验参考。</p>
+  </div>
+</div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
+
